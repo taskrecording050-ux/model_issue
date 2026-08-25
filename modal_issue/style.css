@@ -1,0 +1,98 @@
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  font-family: -apple-system, "Segoe UI", Helvetica, Arial, sans-serif;
+  background: #f4f6f9;
+}
+
+.site-header {
+  background: #ffffff;
+  padding: 16px 24px;
+  box-shadow: 0 2px 8px rgba(20, 30, 60, 0.06);
+}
+
+.brand { font-weight: 700; font-size: 18px; color: #1a2b4c; }
+
+.content {
+  max-width: 640px;
+  margin: 40px auto;
+  padding: 0 24px;
+}
+
+/* Featured card - the transform here was added for a subtle hover-lift
+   animation. It also, invisibly, creates a new CSS stacking context. */
+.featured-card {
+  position: relative;
+  background: #ffffff;
+  border-radius: 14px;
+  box-shadow: 0 10px 30px rgba(20, 30, 60, 0.08);
+  padding: 28px;
+  transform: translateY(0);
+  transition: transform 0.2s;
+}
+
+.featured-card:hover {
+  transform: translateY(-4px);
+}
+
+.featured-card h2 { margin: 0 0 10px; font-size: 19px; color: #1a2b4c; }
+.featured-card p { margin: 0 0 18px; color: #55627a; line-height: 1.5; }
+
+.cta-btn {
+  background: #2e5aac;
+  color: #ffffff;
+  border: none;
+  border-radius: 8px;
+  padding: 10px 18px;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.cta-btn:hover { background: #244a8c; }
+
+/* Modal overlay - meant to cover the entire page. */
+.modal-overlay {
+  position: fixed;
+  inset: 0;
+  background: rgba(20, 30, 60, 0.45);
+  z-index: 9999;
+  display: none;
+  align-items: center;
+  justify-content: center;
+}
+
+.modal-overlay.open {
+  display: flex;
+}
+
+.modal-box {
+  background: #ffffff;
+  border-radius: 12px;
+  padding: 28px;
+  width: 320px;
+  text-align: center;
+}
+
+.modal-box h3 { margin: 0 0 16px; color: #1a2b4c; font-size: 17px; }
+
+.modal-box input {
+  width: 100%;
+  border: 1px solid #d6dbe4;
+  border-radius: 8px;
+  padding: 10px 12px;
+  font-size: 14px;
+  margin-bottom: 14px;
+}
+
+.footer-banner {
+  background: #1a2b4c;
+  color: #ffffff;
+  border-radius: 12px;
+  padding: 24px;
+  margin-top: 24px;
+  text-align: center;
+}
+
+.footer-banner p { margin: 0; }
